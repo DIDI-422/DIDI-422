@@ -30,6 +30,12 @@ Java와 Spring Boot를 중심으로 웹 백엔드 개발을 학습하고 있습�
 
 ## 🚀 Projects
 
+| 🏘️ [동네빌림](#share-platform) | 🥋 [대회 참가 신청 관리 시스템](#competition-registration) |
+| :---: | :---: |
+
+---
+
+<a id="share-platform"></a>
 ### 🏘️ 동네빌림
 **지역 기반 물품 공유·대여 플랫폼**
 
@@ -61,6 +67,7 @@ Java · Spring Boot · Spring Data JPA · MySQL · Thymeleaf
 
 ---
 
+<a id="competition-registration"></a>
 ### 🥋 대회 참가 신청 관리 시스템
 **대회 참가자 정보 관리 웹 서비스**
 
