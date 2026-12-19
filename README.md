@@ -1,16 +1,61 @@
-## Hi there 👋
+# 👋 안녕하세요, 백엔드 개발자를 준비하는 DIDI입니다.
 
-<!--
-**DIDI-422/DIDI-422** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java와 Spring Boot를 중심으로 웹 백엔드 개발을 학습하고 있습니다.  
+기능을 구현하는 데서 그치지 않고, 코드의 동작 원리와 데이터 흐름을 이해하며 성장하는 것을 목표로 합니다.
 
-Here are some ideas to get you started:
+산업디자인 전공과 제품디자이너 실무 경험을 통해 익힌 문제 분석 및 협업 경험을 개발 업무에도 연결하고자 합니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+### Backend
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=flat-square&logoColor=white)
+
+### Database
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![H2](https://img.shields.io/badge/H2-1A6EAD?style=flat-square&logoColor=white)
+
+### Frontend & Tools
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+---
+
+## 🚀 Projects
+
+### 동네빌림 | 지역 기반 물품 공유·대여 플랫폼
+팀 프로젝트 · Java / Spring Boot 기반
+
+- 물품 등록 및 조회, 대여 신청 기능
+- 대여 승인·거절 및 대여 상태 관리
+- 대여 후기(리뷰) 기능
+- 회원, 물품, 대여, 리뷰 중심의 데이터 구조 설계 및 구현
+
+### 대회 계체 관리 시스템
+웹 서비스 리뉴얼 프로젝트
+
+- 대회 참가자 계체 정보 관리
+- 대회 운영 과정의 계체 업무를 웹으로 관리하는 기능 구현
+
+---
+
+## 📚 Currently Learning
+
+- Java & Spring Boot
+- Spring MVC, MyBatis, JPA
+- 관계형 데이터베이스 및 SQL
+- Docker와 AWS 기초
+- Git을 활용한 협업 및 버전 관리
+
+---
+
+## 🎯 Goal
+
+기본기를 꾸준히 다지고, 맡은 기능을 스스로 설명하고 개선할 수 있는 백엔드 개발자로 성장하겠습니다.
