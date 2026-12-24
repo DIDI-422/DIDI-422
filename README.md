@@ -33,7 +33,7 @@ Java와 Spring Boot를 중심으로 웹 백엔드 개발을 학습하고 있습�
 | 프로젝트 | 간단한 설명 |
 | :--- | :--- |
 | [![동네빌림](https://img.shields.io/badge/🏘️_동네빌림-바로가기-transparent?style=flat&labelColor=transparent)](#share-platform) | 지역 물품 대여 |
-| [![대회 참가 신청 관리 시스템](https://img.shields.io/badge/🥋_대회_참가_신청_관리_시스템-바로가기-transparent?style=flat&labelColor=transparent)](#competition-registration) | 대회 신청 관리 |
+| [![MATCH HUB](https://img.shields.io/badge/MATCH_HUB-바로가기-transparent?style=flat&labelColor=transparent)](#match-hub) | 대회 신청 관리 |
 
 ---
 
@@ -75,8 +75,8 @@ Java · Spring Boot · Spring Data JPA · MySQL · Thymeleaf
 
 ---
 
-<a id="competition-registration"></a>
-### 🥋 대회 참가 신청 관리 시스템
+<a id="match-hub"></a>
+### 🥋 MATCH HUB
 **대회 참가자 정보 관리 웹 서비스**
 
 > 개인 프로젝트
@@ -97,6 +97,9 @@ Python · Django · MySQL
 - MySQL 데이터베이스 연동
 - SQL 기반 CRUD 구현
 - 개인 확인 코드를 활용한 참가자 식별
+
+**관련 링크**
+- [MATCH HUB 저장소](https://github.com/DIDI-422/MATCH-HUB)
 
 ---
 
