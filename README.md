@@ -67,6 +67,12 @@ Java · Spring Boot · Spring Data JPA · MySQL · Thymeleaf
 - 대여 기간 중복 여부와 신청 가능 기간을 확인하여 일정 충돌 방지
 - 신청자와 물품 소유자를 확인해 사용자 권한에 따른 기능 접근 제어
 
+
+**관련 링크**
+- [팀 전체 저장소](https://github.com/CBY000724/share-platform/tree/develop)
+- [동네빌림 개인 저장소](https://github.com/DIDI-422/DONGNE-BILLIM)
+- [담당 기능 상세 Notion](https://app.notion.com/p/DONGNE-BILLIM-43ff2aca4cb1804e8f61cc86753f3082?source=copy_link)
+
 ---
 
 <a id="competition-registration"></a>
